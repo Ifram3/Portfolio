@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Jerome Ngwu – Virtual Assistant</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" type="text/css">
+  <link rel="stylesheet" href="./Assets/CabinetGrotesk_Complete/Fonts/WEB/css/cabinet-grotesk.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <span class="nav-logo">Jerome Ngwu</span>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#work">Work</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" onclick="closeMenu()">About</a>
+  <a href="#skills" onclick="closeMenu()">Skills</a>
+  <a href="#work" onclick="closeMenu()">Work</a>
+  <a href="#contact" onclick="closeMenu()">Contact</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <div class="hero-label">Virtual Assistant · Enugu, Nigeria</div>
+    <h1>The person behind<br>the work that <em>actually</em><br>gets done.</h1>
+    <p class="hero-sub">
+      I keep executives organized, deadlines met, and information clean. 
+      The kind of support that doesn't need managing.
+    </p>
+    <div class="hero-cta">
+      <a href="#work" class="btn btn-primary">See my work →</a>
+      <a href="#contact" class="btn btn-outline">Get in touch</a>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="deco deco-1"></div>
+    <div class="deco deco-2"></div>
+    <div class="hero-card">
+      <div class="avatar-ring">JN</div>
+      <div class="card-name">Jerome Ngwu</div>
+      <div class="card-title">Virtual Assistant</div>
+      <div class="card-stats">
+        <div class="stat-box">
+          <span class="stat-num" data-count="2" data-suffix="">2</span>
+          <span class="stat-label">Projects done</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num" data-count="100" data-suffix="%">100%</span>
+          <span class="stat-label">Zero Revisions</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">ALX</span>
+          <span class="stat-label">Certified</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">CS</span>
+          <span class="stat-label">Background</span>
+        </div>
+      </div>
+      <div class="badge-row">
+        <span class="badge">Research</span>
+        <span class="badge">Data</span>
+        <span class="badge">Executive ops</span>
+        <span class="badge">Remote-ready</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="full-divider"></div>
+
+<!-- ABOUT -->
+<section id="about" class="full-section">
+  <div class="section-wrap" style="padding-top:0; padding-bottom:0; max-width:1100px;">
+    <div class="about-grid">
+      <div class="reveal">
+        <div class="section-label">About me</div>
+        <h2>I don't just complete tasks.<br>I make sure they hold up.</h2>
+        <div class="about-body">
+          <p>I'm a Virtual Assistant based in Enugu, Nigeria, certified by ALX Africa. I help busy people stay organized, make sense of information, and run smoother operations, without needing someone to check in at every step.</p>
+          <p>My background is in Computer Science, which means I'm comfortable with tools, systems, and data. Whether it's building a clean report from a messy dataset or setting up a meeting framework that actually works, I think before I act.</p>
+          <p>Both of the real projects I've handled were <strong>submitted once and approved</strong>. That's not a lucky streak, that's how I work.</p>
+          <div class="highlight-block">
+            "I work fully remotely and without hand-holding. Give me what you need done, and I'll bring it back clean."
+          </div>
+        </div>
+      </div>
+
+      <div class="credential-stack reveal" style="transition-delay: 0.15s;">
+        <a href="https://savanna.alxafrica.com/certificates/9C7S2eG5yP" target="_blank" style="text-decoration: none; color: inherit;">
+          <div class="cred-card">
+            <div class="cred-icon">🎓</div>
+            <div class="cred-name">Certified Virtual Assistant</div>
+            <div class="cred-issuer">ALX Africa</div>
+            <div class="cred-date">Feb 2026 – Apr 2026</div>
+          </div>
+        </a>
+        <div class="cred-card" style="background:#fff;">
+          <div class="cred-icon">📚</div>
+          <div class="cred-name">BSc Computer Science</div>
+          <div class="cred-issuer">University of Nigeria, Nsukka</div>
+          <div class="cred-date">Nov 2018 – Expected 2026</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="full-divider"></div>
+
+<!-- SKILLS -->
+<section id="skills" class="full-section">
+  <div class="section-wrap" style="padding-top:0; padding-bottom:0;">
+    <div class="reveal">
+      <div class="section-label">What I bring</div>
+      <h2>Skills built for the job,<br>not just the resume.</h2>
+      <p class="section-intro">Everything listed here is something I've actually used, not just words that sound good on paper.</p>
+    </div>
+
+    <div class="skills-grid stagger">
+      <div class="skill-card">
+        <div class="skill-icon">🔍</div>
+        <div class="skill-title">Research & Reporting</div>
+        <div class="skill-desc">I find what's needed, verify it, and present it in a way that doesn't require a second look.</div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">📊</div>
+        <div class="skill-title">Data Entry & Accuracy</div>
+        <div class="skill-desc">Clean formatting, validation checks, and zero tolerance for sloppy data. I treat every row like it matters.</div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">📋</div>
+        <div class="skill-title">Document Preparation</div>
+        <div class="skill-desc">Reports, agendas, trackers. I produce documents people can actually use, not just open.</div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">📅</div>
+        <div class="skill-title">Calendar & Email Management</div>
+        <div class="skill-desc">I keep schedules clean and inboxes manageable so the people I support can focus on what matters.</div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">🗂️</div>
+        <div class="skill-title">File & Task Organization</div>
+        <div class="skill-desc">Everything in its place. I set up systems that make sense and don't fall apart when things get busy.</div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">🔧</div>
+        <div class="skill-title">Fast with New Tools</div>
+        <div class="skill-desc">Computer science background means I learn software quickly, without needing tutorials for every feature.</div>
+      </div>
+    </div>
+
+    <div class="reveal" style="transition-delay:0.2s;">
+      <div class="section-label" style="margin-top:2.5rem;">Tools I use</div>
+      <div class="tools-wrap">
+        <span class="tool-pill">Google Workspace</span>
+        <span class="tool-pill">Microsoft Office</span>
+        <span class="tool-pill">Notion</span>
+        <span class="tool-pill">Trello</span>
+        <span class="tool-pill">Asana</span>
+        <span class="tool-pill">Canva</span>
+        <span class="tool-pill">Calendly</span>
+        <span class="tool-pill">Slack</span>
+        <span class="tool-pill">Zoom</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="full-divider"></div>
+
+<!-- WORK -->
+<section id="work" class="full-section" style="background:#fff;">
+  <div class="section-wrap" style="padding-top:0; padding-bottom:0;">
+    <div class="reveal">
+      <div class="section-label">Project work</div>
+      <h2>Real projects. Real results.</h2>
+      <p class="section-intro">Both certified projects were completed remotely during my ALX Africa program, submitted once, approved on first review.</p>
+    </div>
+
+    <div class="project-card reveal">
+      <div class="project-meta">
+        <span class="project-org">ALX Africa · Research & Data Management</span>
+        <span class="project-date">Feb – Apr 2026</span>
+      </div>
+      <!-- <div class="project-name">Business Research & Document Analysis</div> -->
+      <ul class="project-bullets">
+        <li>Researched, organized, and delivered a verified 10-city report in Google Sheets in under 4 hours, passing the ALX milestone review on the first submission with no revisions required.</li>
+        <li>Reviewed and standardized formatting across a multi-field dataset, ensuring a clean, error-free document for immediate use. </li>
+        <li>Documented all data sources with a clear reference trail, enabling independent verification and full report transparency.</li>
+      </ul>
+      <div class="project-footer">
+        <span class="result-tag">✓ Approved on first submission</span>
+        <div class="project-links">
+          <a href="https://docs.google.com/spreadsheets/d/1MiCk-DW5tAxmTE0Tcv62uGZ-EeQ-yGlHGXczrhEjGuY/edit?usp=sharing" target="_blank" rel="noopener" class="btn-sm">📄 View Spreadsheet ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card reveal" style="transition-delay:0.1s;">
+      <div class="project-meta">
+        <span class="project-org">ALX Africa · Executive Operations</span>
+        <span class="project-date">Feb – Apr 2026</span>
+      </div>
+      <!-- <div class="project-name">Executive Operations & Workflow Coordination</div> -->
+      <ul class="project-bullets">
+        <li>Coordinated a full executive meeting cycle, creating a 40-minute agenda with 5 structured discussion items, clear time allocations, and assigned responsibilities, in under 2 hours, earning approval on the first submission.</li>
+        <li>Assigned 4 post-meeting action items to named team members, improving accountability and follow-through after meetings.</li>
+        <li>Created a centralized reference document for agenda flow, task ownership, and progress tracking, improving team coordination and reducing back-and-forth communication.</li>
+      </ul>
+      <div class="project-footer">
+        <span class="result-tag">✓ Approved on first submission</span>
+        <div class="project-links">
+          <a href="https://docs.google.com/document/d/1G1S82Ln7OyVHl78uTSdEi5ehBUHCo5Z-xk-Zi-BhPKo/edit?usp=sharing" target="_blank" rel="noopener" class="btn-sm">📝 View Agenda ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="initiative-card reveal" style="transition-delay:0.2s;">
+      <div class="initiative-badge">✦ Personal Initiative</div>
+      <div class="project-meta">
+        <span class="project-org">Self-Initiated · Travel Planning</span>
+        <span class="project-date">2026</span>
+      </div>
+      <div class="project-name">Birthday Getaway Itinerary</div>
+      <p style="font-size:0.88rem; color:var(--ink-muted); line-height:1.7; margin-bottom:0.85rem;">
+        Planned a full trip itinerary from scratch and built it across different tools, not because I had to, but because I wanted to show I can work in whatever format a client needs.
+      </p>
+      <div class="tool-versions">
+        <div class="tool-version">
+          <span class="tv-label"><strong>Google Slides</strong> — Visual itinerary with layout & flow</span>
+          <a href="https://docs.google.com/presentation/d/1fYnzdnshYbEB1Hk8B6CkHInIHhO1s_GgZnTSwHe52Nc/edit?usp=sharing" target="_blank" rel="noopener" class="btn-sm">View Slides ↗</a>
+        </div>
+        <div class="tool-version">
+          <span class="tv-label"><strong>Google Sheets</strong> — Activities, timing & logistics</span>
+          <a href="https://docs.google.com/spreadsheets/d/178bgw5whDSkDdqkXAwfiP2YqvNlNvZCfLXWazNJIfM8/edit?usp=sharing" target="_blank" rel="noopener" class="btn-sm">View Sheet ↗</a>
+        </div>
+        <div class="tool-version">
+          <span class="tv-label"><strong>TripIt</strong> — Same trip as a live travel plan</span>
+          <a href="https://www.tripit.com/p/E271FF65408D0C94830FF5018312ADA7?routing_jurisdiction=EMEA" target="_blank" rel="noopener" class="btn-sm">View on TripIt ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="full-divider"></div>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="reveal">
+    <div class="section-label">Let's talk</div>
+    <h2>Open to work. Ready to start.</h2>
+    <p class="intro-p">If you need someone reliable who works well remotely and delivers clean output without follow-up, let's talk.</p>
+    <div class="contact-links">
+      <a href="mailto:ngwujerome2000@gmail.com" class="contact-link">✉ ngwujerome2000@gmail.com</a>
+      <a href="tel:+2349060844425" class="contact-link">📞 +234 906 084 4425</a>
+      <a href="https://www.linkedin.com/in/jeromengwu" target="_blank" class="contact-link">🔗 LinkedIn</a>
+    </div>
+    <p class="contact-note">Enugu, Nigeria · Available remotely · ALX Certified VA</p>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
